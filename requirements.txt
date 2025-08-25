@@ -1,0 +1,7 @@
+Django==5.2.4
+mangum==0.17.0
+gunicorn
+boto3
+PyMySQL==1.1.1
+mysqlclient
+django-storages

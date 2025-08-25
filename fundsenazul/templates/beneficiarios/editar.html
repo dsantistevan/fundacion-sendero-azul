@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block titulo  %} Editar Beneficiario {% endblock %}
+
+{% block contenido  %}
+
+    <div class="card">
+        <div class="card-header">
+            Editar la información del Beneficiario
+        </div>
+        <div class="card-body">
+            <h4 class="card-title">Datos del Beneficiario </h4>
+            {%  include 'beneficiarios/form.html' %}
+
+        </div>
+        <!-- <div class="card-footer text-muted"></div>*/ -->
+    </div>
+
+{% endblock %}
